@@ -1,7 +1,3 @@
-<<<<<<< HEAD
 
 six 666666
 
-=======
-six
->>>>>>> parent of 73a5094 (I have made changes to six.txt)
